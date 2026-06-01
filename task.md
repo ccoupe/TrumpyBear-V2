@@ -1,0 +1,11 @@
+- [x] Populate component Agents.md files
+    - [x] Root Coordinator: `TrumpyBear-V2/Agents.md`
+    - [x] Core Bear Machine: `trumpybear/Agents.md`
+    - [x] Touchscreen Login UI: `tblogin/Agents.md`
+    - [x] Distributed Audio Server: `mqttaudio/Agents.md`
+    - [x] Laser Turret Controller: `turret/Agents.md`
+    - [x] GLaDOS TTS Engine: `glados-tts/Agents.md`
+    - [x] Whisper STT Server: `whisper/Agents.md`
+    - [x] Shape Tracker Node: `zmqtracker/Agents.md`
+    - [x] Distributed Kodi Player: `kodi/Agents.md`
+- [x] Verify written markdown file contents and formatting

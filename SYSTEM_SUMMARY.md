@@ -55,6 +55,7 @@ The system is built on a distributed architecture where multiple specialized nod
 *   `../glados-tts`: Neural TTS engine.
 *   `../whisper`: Speech-to-text engine.
 *   `../zmqtracker`: Image processing and person tracking.
+*   `../kodi`: Distributed Kodi player for doorbell stream and alerts.
 
 ---
 *Summary generated on: 2026-05-19*
